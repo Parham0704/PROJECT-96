@@ -73,9 +73,9 @@ const shoppingList = {
 // ================= تشخیص روز تمرین بدنسازی (۳ روز در هفته) =================
 const getWorkoutDayFor = (user, dayName) => {
   if (user === "parham") {
-    if (dayName === "شنبه") return "day1"; // پا و سرشانه
-    if (dayName === "دوشنبه") return "day2"; // سینه و جلوبازو
-    if (dayName === "چهارشنبه") return "day3"; // زیربغل و پشت‌بازو
+    if (dayName === "شنبه") return "day1"; // سینه و جلوبازو
+    if (dayName === "دوشنبه") return "day2"; // زیربغل و پشت‌بازو
+    if (dayName === "چهارشنبه") return "day3"; // پا و سرشانه
     return "day1";
   } else {
     return ["شنبه", "دوشنبه", "چهارشنبه", "جمعه"].includes(dayName) ? "day1" : "day2";
@@ -97,7 +97,7 @@ const allDaysParham = {
     { id: "s6_rest", time: "۱۷:۱۵", title: "☕ تنفس و استراحت", desc: "۱۵ دقیقه استراحت چشم و ذهن بین دو تسک", icon: "💧", cat: "routine" },
     { id: "s7", time: "۱۷:۳۰", title: "مطالعه دروس و زبان", desc: "مرور درس‌های دانشگاه + زبان انگلیسی + تولید محتوا در پیج پرایوت", icon: "📚", cat: "study" },
     { id: "s8", time: "۱۹:۰۰", title: "بوستر قبل تمرین", desc: "۲۰۰ گرم (۲ عدد متوسط) سیب‌زمینی + ۲ عدد سفیده + ۱ شات اسپرسو", icon: "⚡", cat: "routine", alts: ["۲ عدد موز + قهوه", "۱.۵ کف‌دست نان + ۱ ق.غ کره بادام‌زمینی"] },
-    { id: "s9", time: "۱۹:۱۵", title: "حرکت و ورود به باشگاه", desc: "۱۹:۴۵ شروع گرم‌کردن انفرادی و هوازی؛ ۲۰:۳۰ شروع بدنسازی (پا و سرشانه) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
+    { id: "s9", time: "۱۹:۱۵", title: "حرکت و ورود به باشگاه", desc: "۱۹:۴۵ شروع گرم‌کردن انفرادی و هوازی؛ ۲۰:۳۰ شروع بدنسازی (سینه و جلوبازو) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
     { id: "s10", time: "۲۲:۰۰", title: "شیک ریکاوری آنابولیک", desc: "۲۵۰ سی‌‌سی شیر + ۴۰ گرم (۴ ق.غ) شیرخشک پگاه + ۵ گرم کراتین + ۳ عدد خرما", icon: "🥤", cat: "routine", alts: ["۴ عدد سفیده تخم‌مرغ + ۱ سیب‌زمینی"] },
     { id: "s11", time: "۲۲:۱۵", title: "شام، حمام و کتاب", desc: "۲۰۰ گرم (۸ تکه) فیله مرغ + ۲۰۰ گرم (۱۰ ق.غ) برنج + مطالعه کتاب", icon: "📖", cat: "routine", alts: ["۲۰۰ گرم (۱.۵ سیخ) جگر مرغ + ۱۰ ق.غ برنج", "۱.۵ پیاله عدسی پرملات + ۲ عدد تخم‌مرغ"] },
     { id: "s12", time: "۲۲:۳۰", title: "روتین بدون دوپامین", desc: "۱ ساعت قبل خواب دوری از گوشی و تلویزیون + ۵ دقیقه خالی کردن ذهن روی کاغذ + ۵ دقیقه سکوت مطلق", icon: "🌙", cat: "routine" },
@@ -144,7 +144,7 @@ const allDaysParham = {
     { id: "m8_rest", time: "۱۶:۰۰", title: "☕ استراحت عصر", desc: "۲۰ دقیقه استراحت بین کارها", icon: "💧", cat: "routine" },
     { id: "m9", time: "۱۶:۲۰", title: "مرور درس و نظافت", desc: "حل تمرین دانشگاه + نظافت اتاق و وسایل", icon: "🧹", cat: "routine" },
     { id: "m10", time: "۱۹:۰۰", title: "بوستر قبل تمرین", desc: "۲۰۰ گرم (۲ عدد) سیب‌زمینی + ۱ شات اسپرسو + ۱ عدد سیب", icon: "⚡", cat: "routine", alts: ["۲ عدد موز + قهوه", "۱ کف دست نان + پنیر + ۳ خرما"] },
-    { id: "m11", time: "۱۹:۱۵", title: "حرکت و ورود به باشگاه", desc: "۱۹:۴۵ گرم‌کردن و هوازی؛ ۲۰:۳۰ شروع بدنسازی (سینه و جلوبازو) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
+    { id: "m11", time: "۱۹:۱۵", title: "حرکت و ورود به باشگاه", desc: "۱۹:۴۵ گرم‌کردن و هوازی؛ ۲۰:۳۰ شروع بدنسازی (زیربغل و پشت‌بازو) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
     { id: "m12", time: "۲۲:۰۰", title: "شیک ریکاوری آنابولیک", desc: "۲۵۰ سی‌سی شیر + ۴۰ گرم شیرخشک پگاه + ۵ گرم کراتین + ۳ عدد خرما", icon: "🥤", cat: "routine", alts: ["۴ عدد سفیده تخم‌مرغ"] },
     { id: "m13", time: "۲۲:۱۵", title: "شام، حمام و کتاب", desc: "۲۵۰ گرم تن ماهی + ۲۵۰ گرم کته + مطالعه کتاب", icon: "📖", cat: "routine", alts: ["۲۵۰ گرم ران مرغ + ۱۲ ق.غ کته", "نرگسی (۳ تخم مرغ + اسفناج) + ۱.۵ کف دست نان"] },
     { id: "m14", time: "۲۲:۳۰", title: "روتین بدون دوپامین", desc: "۱ ساعت قبل خواب بدون گوشی + ۵ دقیقه خالی کردن ذهن روی کاغذ + ۵ دقیقه سکوت مطلق", icon: "🌙", cat: "routine" },
@@ -184,7 +184,7 @@ const allDaysParham = {
     { id: "w6_sup", time: "۱۵:۱۵", title: "ویتامین ناهار", desc: "۱ عدد قرص ب-کمپلکس", icon: "💊", cat: "routine" },
     { id: "w7", time: "۱۷:۱۵", title: "ترانزیت برگشت و زبان", desc: "مسیر برگشت + تمرین مکالمه زبان با مریم (رسیدن: ۱۹:۳۰)", icon: "🚌", cat: "study" },
     { id: "w8", time: "۱۹:۳۰", title: "بوستر قبل تمرین", desc: "۲۰۰ گرم (۲ عدد متوسط) سیب‌زمینی + ۱ شات اسپرسو", icon: "⚡", cat: "routine", alts: ["۲ عدد موز", "۱ لیوان شربت خانگی آبلیمو عسل"] },
-    { id: "w9", time: "۱۹:۴۵", title: "ورود به باشگاه بدنسازی", desc: "گرم‌کردن انفرادی و شروع بدنسازی (زیربغل و پشت‌بازو) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
+    { id: "w9", time: "۱۹:۴۵", title: "ورود به باشگاه بدنسازی", desc: "گرم‌کردن انفرادی و شروع بدنسازی (پا و سرشانه) تا ۲۲:۰۰", icon: "💪", cat: "sport" },
     { id: "w10", time: "۲۲:۰۰", title: "شیک ریکاوری آنابولیک", desc: "۲۵۰ سی‌سی شیر + ۴۰ گرم شیرخشک پگاه + ۵ گرم کراتین + ۳ عدد خرما", icon: "🥤", cat: "routine", alts: ["۴ عدد سفیده تخم‌مرغ"] },
     { id: "w11", time: "۲۲:۱۵", title: "شام، حمام و کتاب", desc: "۲۰۰ گرم جگر گوساله + ۲۰۰ گرم نان + مطالعه کتاب", icon: "📖", cat: "routine", alts: ["۲۰۰ گرم جگر مرغ + نان", "۱.۵ پیاله خوراک عدسی پرملات"] },
     { id: "w12", time: "۲۲:۳۰", title: "روتین بدون دوپامین", desc: "۱ ساعت قبل خواب بدون گوشی + ۵ دقیقه خالی کردن ذهن روی کاغذ + ۵ دقیقه سکوت مطلق", icon: "🌙", cat: "routine" },
@@ -296,7 +296,7 @@ const allDaysMaryam = {
 const workoutParham = [
   {
     dayId: "day1",
-    dayName: "شنبه (پا و سرشانه)",
+    dayName: "شنبه (سینه و جلوبازو)",
     warmup: [
       { id: "w1_w1", name: "گرم‌کردن انفرادی و هوازی", sets: ["تیک"] }
     ],
@@ -304,20 +304,19 @@ const workoutParham = [
       {
         title: "عضلات هدف امروز",
         exercises: [
-          { id: "w1_g1_1", name: "پا", sets: ["تیک"] },
-          { id: "w1_g1_2", name: "سرشانه", sets: ["تیک"] }
+          { id: "w1_g1_1", name: "سینه", sets: ["تیک"] },
+          { id: "w1_g1_2", name: "جلوبازو", sets: ["تیک"] }
         ]
       }
     ],
     cooldown: [
-      { id: "w1_c1", name: "ساق پا", sets: ["تیک"] },
-      { id: "w1_c2", name: "تقویت ساعد و مچ", sets: ["تیک"] },
-      { id: "w1_c3", name: "فیله کمر", sets: ["تیک"] }
+      { id: "w1_c1", name: "تقویت ساعد و مچ", sets: ["تیک"] },
+      { id: "w1_c2", name: "فیله کمر", sets: ["تیک"] }
     ]
   },
   {
     dayId: "day2",
-    dayName: "دوشنبه (سینه و جلوبازو)",
+    dayName: "دوشنبه (زیربغل و پشت‌بازو)",
     warmup: [
       { id: "w2_w1", name: "گرم‌کردن انفرادی و هوازی", sets: ["تیک"] }
     ],
@@ -325,8 +324,8 @@ const workoutParham = [
       {
         title: "عضلات هدف امروز",
         exercises: [
-          { id: "w2_g1_1", name: "سینه", sets: ["تیک"] },
-          { id: "w2_g1_2", name: "جلوبازو", sets: ["تیک"] }
+          { id: "w2_g1_1", name: "زیربغل", sets: ["تیک"] },
+          { id: "w2_g1_2", name: "پشت‌بازو", sets: ["تیک"] }
         ]
       }
     ],
@@ -337,7 +336,7 @@ const workoutParham = [
   },
   {
     dayId: "day3",
-    dayName: "چهارشنبه (زیربغل و پشت‌بازو)",
+    dayName: "چهارشنبه (پا و سرشانه)",
     warmup: [
       { id: "w3_w1", name: "گرم‌کردن انفرادی و هوازی", sets: ["تیک"] }
     ],
@@ -345,14 +344,15 @@ const workoutParham = [
       {
         title: "عضلات هدف امروز",
         exercises: [
-          { id: "w3_g1_1", name: "زیربغل", sets: ["تیک"] },
-          { id: "w3_g1_2", name: "پشت‌بازو", sets: ["تیک"] }
+          { id: "w3_g1_1", name: "پا", sets: ["تیک"] },
+          { id: "w3_g1_2", name: "سرشانه", sets: ["تیک"] }
         ]
       }
     ],
     cooldown: [
-      { id: "w3_c1", name: "تقویت ساعد و مچ", sets: ["تیک"] },
-      { id: "w3_c2", name: "فیله کمر", sets: ["تیک"] }
+      { id: "w3_c1", name: "ساق پا", sets: ["تیک"] },
+      { id: "w3_c2", name: "تقویت ساعد و مچ", sets: ["تیک"] },
+      { id: "w3_c3", name: "فیله کمر", sets: ["تیک"] }
     ]
   }
 ];
@@ -1314,10 +1314,10 @@ export default function App() {
 
             {/* اسکرول افقی و کامل برای روزهای تمرین در اندروید */}
             <div style={{ display: "flex", gap: "8px", background: "#111", padding: "6px", borderRadius: "12px", marginBottom: "20px", overflowX: "auto", whiteSpace: "nowrap", width: "100%" }}>
-              <button onClick={() => setActiveWorkoutDay("day1")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day1" ? themeColor : "transparent", color: activeWorkoutDay === "day1" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>شنبه (پا و سرشانه)</button>
-              <button onClick={() => setActiveWorkoutDay("day2")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day2" ? themeColor : "transparent", color: activeWorkoutDay === "day2" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>دوشنبه (سینه و جلوبازو)</button>
+              <button onClick={() => setActiveWorkoutDay("day1")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day1" ? themeColor : "transparent", color: activeWorkoutDay === "day1" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>شنبه (سینه و جلوبازو)</button>
+              <button onClick={() => setActiveWorkoutDay("day2")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day2" ? themeColor : "transparent", color: activeWorkoutDay === "day2" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>دوشنبه (زیربغل و پشت‌بازو)</button>
               {activeUser === "parham" && (
-                <button onClick={() => setActiveWorkoutDay("day3")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day3" ? themeColor : "transparent", color: activeWorkoutDay === "day3" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>چهارشنبه (زیربغل و پشت‌بازو)</button>
+                <button onClick={() => setActiveWorkoutDay("day3")} style={{ flex: 1, padding: "10px 14px", borderRadius: "8px", border: "none", background: activeWorkoutDay === "day3" ? themeColor : "transparent", color: activeWorkoutDay === "day3" ? "#fff" : "#888", fontWeight: "bold", cursor: "pointer", flexShrink: 0, fontSize: "13px" }}>چهارشنبه (پا و سرشانه)</button>
               )}
             </div>
             
